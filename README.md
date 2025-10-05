@@ -9,7 +9,7 @@ Flutter'da **bayat verileri yönetmek** için üç farklı önbellekleme stratej
 - [Kurulum](#-kurulum)
 - [Kullanım](#-kullanım)
 - [Mimari](#-mimari)
-- [Karşılaştırma](#-karşılaştırma)
+
 
 ## ✨ Özellikler
 
@@ -257,6 +257,9 @@ final etagProductsProvider = StateNotifierProvider<
 
 ##  Ekran Görüntüleri
 
+<img width="400" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2025-10-05 at 13 57 19" src="https://github.com/user-attachments/assets/a10d6e1d-7cb3-41d4-bc7e-ae2767c9c90c" />
+<img width="400" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2025-10-05 at 13 57 14" src="https://github.com/user-attachments/assets/432a90f9-52c3-4c52-bab8-b4e7029f85ba" />
+<img width="400" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2025-10-05 at 13 57 10" src="https://github.com/user-attachments/assets/cf000954-8f6e-48ac-b1a7-d60bbff596de" />
 
 
 
