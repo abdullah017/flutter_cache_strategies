@@ -278,7 +278,7 @@ Bu proje MIT lisansı altında lisanslanmıştır.
 
 ## 📚 Kaynaklar
 
-- [Medium Makalesi](https://medium.com/@yourusername/flutter-cache-strategies) - Detaylı açıklama
+- [Medium Makalesi](https://medium.com/@abdullahtas/flutterda-%C3%B6nbellek-stratejileriyle-bayat-verileri-nas%C4%B1l-y%C3%B6netiriz-26858158a86c) - Detaylı açıklama
 - [Flutter Docs](https://flutter.dev/docs)
 - [Riverpod Docs](https://riverpod.dev)
 - [HTTP Caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching)
